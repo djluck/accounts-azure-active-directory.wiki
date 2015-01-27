@@ -8,4 +8,4 @@ This page aims to get your meteor app authenticating against your Azure Active D
 * Application ID
 * Client Secret
 
-Enter and press save. 
+Enter and press "Save configuration". 
