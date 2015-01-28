@@ -1,6 +1,9 @@
-(not ready)
 
-Before getting set up with Azure AD, you're going to need an Azure AD account. You can sign up for free http://azure.microsoft.com/en-gb/pricing/free-trial/.
+
+## Creating an Azure AD account
+Setting up a mirror of your organization's Active Directory is beyond the scope of this introduction. However, you can create a free [Azure AD account](http://azure.microsoft.com/en-gb/pricing/free-trial/) for the purposes of testing this package.
+
+## Adding your meteor app as an application
 
 Once you have an Azure AD account, please follow these steps to add meteor as an application to Azure AD. These steps are not meant to be comprehensive and assume some knowledge of Azure AD- please refer to this guide for more details.
 
