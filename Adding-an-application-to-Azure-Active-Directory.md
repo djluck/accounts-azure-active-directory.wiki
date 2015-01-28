@@ -23,7 +23,3 @@ Once you have an Azure account and have created an Azure AD tenant, follow these
 13. Click **SAVE**. Your Secret key will now be visible. Make a note of it.
 14. Locate the **CLIENT ID** and make a note of it.
 15. Click the **VIEW ENDPOINTS** button at the bottom of the page. In the popup that appears, make a note of the Guid that appears in the **OAUTH 2.0 AUTHORIZATION ENDPOINT** (a guid looks something like this: 93aea0df-f872-44a6-86aa-1f87271427f4). This is your tenant id- make a note of it.
-
-You should now have all the information you need to configure meteor.
-Add a new application with the Sign-on Url set to [x]. The application name and id are unimportant (but the App Id must be unique, see here for more information)
-Generate a new secret key for the application.
